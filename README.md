@@ -4,32 +4,40 @@
 
 Lucas Richard dos Santos Silva — December 2026
 
-Artigo de arquitetura/posicionamento disponibilizado para **revisão por pares** neste repositório, no formato PDF.
+Architecture and position paper made available for **peer review** in PDF format.
 
-> **Nota para revisores:** este é um artigo teórico de arquitetura. Nenhum resultado empírico é reivindicado; o texto formula hipóteses testáveis (H1–H4), um contrato JSON tipado, um plano de validação e critérios de falsificação.
+> **Note for reviewers:** This is a theoretical architecture paper. No empirical results are claimed; the text states testable hypotheses (H1–H4), a typed JSON contract, a validation plan, and falsification criteria.
 
-## PDF para revisão por pares
+## Preprint for peer review
 
 [`preprint.pdf`](preprint.pdf)
 
-O repositório publica apenas o PDF — as fontes LaTeX são mantidas localmente e não são versionadas, para facilitar o compartilhamento e a avaliação colaborativa do artigo.
+This repository publishes only the PDF — the LaTeX sources are kept locally and are not versioned, to keep sharing and collaborative evaluation simple.
 
-## Conteúdo do artigo
+## Languages
 
-- **Arquitetura (Seção 3):** formulação formal de $\mathcal{A} = (\mathcal{S}_2, \mathcal{S}_1, \mathcal{M}, \mathcal{J}, \Pi, \mathcal{K})$, com separação entre deliberação assíncrona (0,5–1 Hz) e controle local (30–50 Hz).
-- **Contrato JSON (Seção 4):** interface tipada e auditável entre deliberação e ação, com critério de sucesso embutido.
-- **Aprendizado sem retreino contínuo (Seção 5):** juiz multimodal que consolida experiência na memória episódica, separando aprendizado cognitivo de aprendizado motor.
-- **Hipóteses testáveis (Seção 3.2 e Seção 7):** H1 (desacoplamento), H2 (amortização por memória), H3 (melhoria em malha fechada) e H4 (segurança garantida pelo kernel local).
-- **Roadmap de validação (Seção 7):** fases, baselines, ablations, métricas e critérios de falsificação.
+- [English](README.md) (main)
+- [Português](README.pt.md)
+- [Español](README.es.md)
+- [中文（简体）](README.zh.md)
+- [Français](README.fr.md)
 
-## Segurança e credenciais
+## Contents of the paper
 
-Nenhum arquivo `.env`, chave privada, token ou credencial é versionado neste repositório. O `.gitignore` bloqueia explicitamente:
+- **Architecture (Section 3):** formal formulation of $\mathcal{A} = (\mathcal{S}_2, \mathcal{S}_1, \mathcal{M}, \mathcal{J}, \Pi, \mathcal{K})$, separating asynchronous deliberation (0.5–1 Hz) from local control (30–50 Hz).
+- **JSON Contract (Section 4):** typed, auditable interface between deliberation and action, with an embedded success criterion.
+- **Learning without continuous retraining (Section 5):** a multimodal judge consolidates experience into episodic memory, separating cognitive learning from motor learning.
+- **Testable hypotheses (Section 3.2 and Section 7):** H1 (decoupling), H2 (amortization through memory), H3 (closed-loop improvement), H4 (safety enforced by the local kernel).
+- **Validation roadmap (Section 7):** phases, baselines, ablations, metrics, and falsification criteria.
 
-- `.env`, `.env.*` (com exceção de `.env.example`), `*.env`, `.envrc`
-- chaves e certificados (`*.pem`, `*.key`, `*.p12`, `*.pfx`, `id_rsa`, `id_ed25519`, `.ssh/`, `.gnupg/`)
-- arquivos de credenciais de serviços (`credentials*`, `*secret*`, `service-account*.json`, `.netrc`, `.npmrc`, `.pypirc`, `.aws/credentials`)
+## Security and credentials
 
-## Licença
+No `.env` file, private key, token, or credential is versioned in this repository. The `.gitignore` explicitly blocks:
 
-Ainda não definida. Consulte o autor antes de redistribuir ou reutilizar o texto.
+- `.env`, `.env.*` (except `.env.example`), `*.env`, `.envrc`
+- keys and certificates (`*.pem`, `*.key`, `*.p12`, `*.pfx`, `id_rsa`, `id_ed25519`, `.ssh/`, `.gnupg/`)
+- service credential files (`credentials*`, `*secret*`, `service-account*.json`, `.netrc`, `.npmrc`, `.pypirc`, `.aws/credentials`)
+
+## License
+
+Not yet defined. Please contact the author before redistributing or reusing the text.
