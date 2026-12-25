@@ -1,0 +1,103 @@
+# =====================================================================
+# Segredos, credenciais e arquivos de ambiente (NUNCA versionar)
+# =====================================================================
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+
+# Chaves, certificados e arquivos de autenticacao
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+id_dsa
+known_hosts
+.ssh/
+.gnupg/
+.aws/credentials
+.aws/config
+.netrc
+.npmrc
+.pypirc
+.htpasswd
+credentials
+credentials.*
+*credentials*.json
+*secret*
+*secrets*
+service-account*.json
+token.json
+tokens.json
+*.token
+*.secret
+*.sqlite
+*.db
+
+# =====================================================================
+# Artefatos de compilacao LaTeX (regeneraveis a partir de .tex e .bib)
+# =====================================================================
+*.aux
+*.bbl
+*.blg
+*.bcf
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.idx
+*.ilg
+*.ind
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.nav
+*.snm
+*.vrb
+*.synctex.gz
+*.synctex
+*.fdb_latexmk
+*.fls
+*.run.xml
+*.xdv
+*.dvi
+*.bak
+*.sav
+*.tmp
+auto/
+
+# =====================================================================
+# Sistema operacional e Editores
+# =====================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================================================================
+# Node / Python / builds (caso codigo de validacao seja adicionado)
+# =====================================================================
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
