@@ -10,7 +10,7 @@ Artigo de arquitetura/posicionamento disponibilizado para **revisão por pares**
 
 ## PDF para revisão por pares
 
-[`AGI_FLAVOR_Hybrid_Cognitive_Architecture_for_Domestic_Humanoid_Robotics_2026.pdf`](AGI_FLAVOR_Hybrid_Cognitive_Architecture_for_Domestic_Humanoid_Robotics_2026.pdf)
+[`preprint.pdf`](preprint.pdf)
 
 O repositório publica apenas o PDF — as fontes LaTeX são mantidas localmente e não são versionadas, para facilitar o compartilhamento e a avaliação colaborativa do artigo.
 
