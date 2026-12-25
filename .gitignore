@@ -43,6 +43,13 @@ tokens.json
 *.db
 
 # =====================================================================
+# Fontes LaTeX mantidas apenas localmente
+# O repositorio publica somente o PDF para revisao por pares
+# =====================================================================
+main.tex
+referencias.bib
+
+# =====================================================================
 # Artefatos de compilacao LaTeX (regeneraveis a partir de .tex e .bib)
 # =====================================================================
 *.aux
