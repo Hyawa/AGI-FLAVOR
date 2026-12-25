@@ -30,14 +30,20 @@ Lucas Richard dos Santos Silva — 2026 年 12 月
 - **可检验假设（第 3.2 节与第 7 节）：** H1（解耦）、H2（通过记忆摊薄成本）、H3（闭环改进）、H4（由本地安全内核保障安全）。
 - **验证路线图（第 7 节）：** 阶段、基线、消融实验、指标与证伪标准。
 
-## 安全与凭据
+---
 
-本仓库不提交任何 `.env` 文件、私钥、令牌或凭据。`.gitignore` 明确屏蔽：
+**脚注 — 引用：** 欢迎在您自己的研究和论文中引用本工作，只需注明作者并引用本预印本即可。
 
-- `.env`、`.env.*`（`.env.example` 除外）、`*.env`、`.envrc`
-- 密钥与证书（`*.pem`、`*.key`、`*.p12`、`*.pfx`、`id_rsa`、`id_ed25519`、`.ssh/`、`.gnupg/`）
-- 服务凭据文件（`credentials*`、`*secret*`、`service-account*.json`、`.netrc`、`.npmrc`、`.pypirc`、`.aws/credentials`）
+在 LaTeX 中引用时，请将以下条目加入您的 `.bib` 文件：
 
-## 许可
+```bibtex
+@misc{silva2026agiflavor,
+  author       = {Lucas Richard dos Santos Silva},
+  title        = {AGI FLAVOR: A Hybrid Cognitive Architecture for General-Purpose Domestic Humanoid Robotics},
+  year         = {2026},
+  month        = {dec},
+  howpublished = {Preprint, https://github.com/Hyawa/AGI-FLAVOR}
+}
+```
 
-尚未确定。转载或复用本文内容前请联系作者。
+然后在正文中以 `\cite{silva2026agiflavor}` 引用。

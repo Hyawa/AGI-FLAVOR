@@ -30,14 +30,20 @@ Este repositorio publica únicamente el PDF; las fuentes LaTeX se mantienen loca
 - **Hipótesis comprobables (Sección 3.2 y Sección 7):** H1 (desacoplamiento), H2 (amortización mediante memoria), H3 (mejora en bucle cerrado) y H4 (seguridad garantizada por el núcleo local).
 - **Hoja de ruta de validación (Sección 7):** fases, líneas base, ablaciones, métricas y criterios de falsabilidad.
 
-## Seguridad y credenciales
+---
 
-No se versiona ningún archivo `.env`, clave privada, token ni credencial en este repositorio. El `.gitignore` bloquea explícitamente:
+**Nota al pie — Cita:** puedes citar este trabajo en tus propias investigaciones y artículos, siempre que des crédito al autor y hagas referencia a este preprint.
 
-- `.env`, `.env.*` (excepto `.env.example`), `*.env`, `.envrc`
-- claves y certificados (`*.pem`, `*.key`, `*.p12`, `*.pfx`, `id_rsa`, `id_ed25519`, `.ssh/`, `.gnupg/`)
-- archivos de credenciales de servicios (`credentials*`, `*secret*`, `service-account*.json`, `.netrc`, `.npmrc`, `.pypirc`, `.aws/credentials`)
+Para citarlo en LaTeX, añade la siguiente entrada a tu archivo `.bib`:
 
-## Licencia
+```bibtex
+@misc{silva2026agiflavor,
+  author       = {Lucas Richard dos Santos Silva},
+  title        = {AGI FLAVOR: A Hybrid Cognitive Architecture for General-Purpose Domestic Humanoid Robotics},
+  year         = {2026},
+  month        = {dec},
+  howpublished = {Preprint, https://github.com/Hyawa/AGI-FLAVOR}
+}
+```
 
-Aún no definida. Consulte al autor antes de redistribuir o reutilizar el texto.
+Luego cítalo en el texto con `\cite{silva2026agiflavor}`.
